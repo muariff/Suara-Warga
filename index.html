@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SUARA WARGA - Platform simulasi aspirasi dan partisipasi masyarakat Kota Surabaya">
+    <title>SUARA WARGA - Suaramu, Masa Depan Surabaya</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1 class="logo-text">SUARA WARGA</h1>
+                </div>
+                <span class="badge badge-academic">Proyek Akademik/Simulasi</span>
+                    <button class="mobile-menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-nav">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav id="main-nav" class="nav" aria-label="Navigasi utama">
+                    <ul class="nav-list">
+                        <li><a href="#beranda" class="nav-link active">Beranda</a></li>
+                        <li><a href="#profil" class="nav-link">Profil & Masalah</a></li>
+                        <li><a href="#layanan" class="nav-link">Informasi Layanan</a></li>
+                        <li><a href="#form-aspirasi" class="nav-link">Form Simulasi</a></li>
+                        <li><a href="#jelajah" class="nav-link">Jelajahi Aspirasi</a></li>
+                        <li><a href="#transparansi" class="nav-link">Transparansi</a></li>
+                        <li><a href="#tentang" class="nav-link">Tentang</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="beranda" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <span class="hero-badge">Untuk Warga, Komunitas, dan Pemerhati Isu Publik</span>
+                    <h2 class="hero-title">Suaramu, Masa Depan Surabaya.</h2>
+                    <p class="hero-subtitle">Ruang digital simulasi untuk menyampaikan gagasan, menjelajahi aspirasi, dan memahami partisipasi masyarakat dalam pembangunan kota.</p>
+                    
+                    <div class="hero-problem">
+                        <h3 class="problem-title">Mengapa SUARA WARGA?</h3>
+                        <p class="problem-text">Warga membutuhkan informasi yang jelas dan mudah dipahami mengenai cara menyampaikan aspirasi serta tahapan partisipasi publik.</p>
+                    </div>
+
+                    <div class="hero-value">
+                        <p class="value-text">Satu ruang digital untuk menyampaikan gagasan, memahami kebutuhan bersama, dan mendorong partisipasi publik yang lebih terbuka.</p>
+                    </div>
+
+                    <div class="hero-cta">
+                        <a href="#form-aspirasi" class="btn btn-primary">Coba Sampaikan Aspirasi</a>
+                        <a href="#jelajah" class="btn btn-secondary">Jelajahi Aspirasi</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">247</div>
+                        <div class="stat-label">Aspirasi Simulasi</div>
+                        <div class="stat-badge">Data Simulasi</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">6</div>
+                        <div class="stat-label">Kategori Aspirasi</div>
+                        <div class="stat-badge">Data Simulasi</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">1,842</div>
+                        <div class="stat-label">Dukungan Simulasi</div>
+                        <div class="stat-badge">Data Simulasi</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">31</div>
+                        <div class="stat-label">Wilayah Surabaya</div>
+                        <div class="stat-badge">Data Simulasi</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="categories">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Kategori Aspirasi</h2>
+                    <p class="section-subtitle">Jelajahi berbagai kategori aspirasi masyarakat</p>
+                    <span class="data-label">Data Simulasi</span>
+                </div>
+                <div class="category-grid">
+                    <div class="category-card">
+                        <div class="category-icon">🏗️</div>
+                        <h3 class="category-title">Infrastruktur Lingkungan</h3>
+                        <p class="category-desc">Jalan, drainase, dan fasilitas lingkungan</p>
+                        <div class="category-count">42 aspirasi</div>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">🗑️</div>
+                        <h3 class="category-title">Kebersihan & Persampahan</h3>
+                        <p class="category-desc">Pengelolaan sampah dan kebersihan</p>
+                        <div class="category-count">38 aspirasi</div>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">🏛️</div>
+                        <h3 class="category-title">Fasilitas Umum</h3>
+                        <p class="category-desc">Taman, lapangan, fasilitas publik</p>
+                        <div class="category-count">51 aspirasi</div>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">🚌</div>
+                        <h3 class="category-title">Transportasi</h3>
+                        <p class="category-desc">Angkutan umum dan aksesibilitas</p>
+                        <div class="category-count">34 aspirasi</div>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">🌳</div>
+                        <h3 class="category-title">Ruang Terbuka & Lingkungan</h3>
+                        <p class="category-desc">Ruang hijau dan kualitas lingkungan</p>
+                        <div class="category-count">47 aspirasi</div>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">📋</div>
+                        <h3 class="category-title">Pelayanan Publik</h3>
+                        <p class="category-desc">Kualitas pelayanan masyarakat</p>
+                        <div class="category-count">35 aspirasi</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="profil" class="profile-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Profil & Masalah</h2>
+                    <p class="section-subtitle">Konteks studi dan latar belakang inovasi</p>
+                </div>
+
+                <div class="profile-grid">
+                    <div class="profile-card">
+                        <h3 class="profile-card-title">Wilayah Studi</h3>
+                        <div class="profile-card-content">
+                            <p class="profile-location">Kota Surabaya, Provinsi Jawa Timur</p>
+                            <p class="profile-text">Kota terbesar kedua di Indonesia dengan populasi sekitar 2,8 juta jiwa dan 31 kecamatan.</p>
+                        </div>
+                    </div>
+
+                    <div class="profile-card">
+                        <h3 class="profile-card-title">Objek Studi</h3>
+                        <div class="profile-card-content">
+                            <p class="profile-text">Partisipasi masyarakat dalam penyampaian aspirasi mengenai kebutuhan lingkungan, fasilitas publik, dan kualitas pelayanan.</p>
+                            <p class="profile-text"><strong>Contoh kategori isu:</strong></p>
+                            <ul class="profile-list">
+                                <li>Infrastruktur lingkungan</li>
+                                <li>Kebersihan dan persampahan</li>
+                                <li>Fasilitas umum</li>
+                                <li>Transportasi</li>
+                                <li>Ruang terbuka</li>
+                                <li>Pelayanan publik</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="profile-card">
+                        <h3 class="profile-card-title">Segmentasi Pengguna Terdampak</h3>
+                        <div class="profile-card-content">
+                            <ul class="profile-list">
+                                <li>Warga yang ingin menyampaikan gagasan atau saran</li>
+                                <li>Warga yang ingin mengetahui isu dan usulan publik di lingkungannya</li>
+                                <li>Komunitas/kelompok masyarakat yang mendorong partisipasi</li>
+                                <li>Mahasiswa dan peneliti yang mempelajari governansi digital</li>
+                                <li>Pengelola pelayanan publik sebagai pemangku kepentingan konseptual</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="profile-card">
+                        <h3 class="profile-card-title">Problem Statement</h3>
+                        <div class="profile-card-content">
+                            <p class="profile-text">Warga membutuhkan cara yang mudah dipahami untuk menyampaikan gagasan dan kebutuhan publik serta memahami bagaimana aspirasi dapat diklasifikasikan, dibahas, dan ditindaklanjuti oleh pihak yang berwenang.</p>
+                            <p class="profile-text">Tanpa informasi alur yang jelas, warga dapat kesulitan mengetahui perbedaan aspirasi, pengaduan, dan permintaan informasi, serta tidak memahami batas peran sebuah platform partisipasi digital.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="root-cause-section">
+                    <h3 class="subsection-title">Root Cause (Hipotesis yang Perlu Divalidasi)</h3>
+                    <p class="root-cause-note">Hipotesis berikut bukan kesimpulan penelitian. Validasi memerlukan wawancara, survei, observasi, atau telaah dokumen resmi.</p>
+                    <div class="root-cause-grid">
+                        <div class="root-cause-item">
+                            <span class="root-cause-number">1</span>
+                            <p>Informasi tentang saluran partisipasi dan jenis masukan publik mungkin tersebar di beberapa kanal.</p>
+                        </div>
+                        <div class="root-cause-item">
+                            <span class="root-cause-number">2</span>
+                            <p>Sebagian warga mungkin belum memahami perbedaan aspirasi, pengaduan, dan permintaan informasi.</p>
+                        </div>
+                        <div class="root-cause-item">
+                            <span class="root-cause-number">3</span>
+                            <p>Warga mungkin membutuhkan penjelasan yang lebih mudah mengenai tahapan setelah aspirasi disampaikan.</p>
+                        </div>
+                        <div class="root-cause-item">
+                            <span class="root-cause-number">4</span>
+                            <p>Warga mungkin membutuhkan ringkasan isu berdasarkan kategori agar dapat memahami kebutuhan publik secara lebih terstruktur.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="innovation-goals">
+                    <h3 class="subsection-title">Tujuan Inovasi</h3>
+                    <ul class="goals-list">
+                        <li>Meningkatkan pemahaman tentang partisipasi publik digital.</li>
+                        <li>Menyediakan simulasi pengiriman aspirasi yang mudah digunakan.</li>
+                        <li>Menyajikan alur dan status aspirasi secara transparan dalam konteks simulasi.</li>
+                        <li>Mendorong literasi warga mengenai hak, kanal, dan batasan partisipasi digital.</li>
+                        <li>Memperlihatkan prinsip partisipasi, transparansi, responsivitas, dan akuntabilitas.</li>
+                    </ul>
+                </div>
+
+                <div class="reference-section">
+                    <h3 class="subsection-title">Referensi</h3>
+                    <div class="reference-content">
+                        <p class="reference-text"><strong>SP4N-LAPOR!</strong> menjelaskan tiga kelompok masukan: pengaduan, aspirasi/saran, dan permintaan informasi.</p>
+                        <div class="reference-links">
+                            <a href="https://lapor.go.id/faq" target="_blank" rel="noopener noreferrer" class="reference-link">FAQ SP4N-LAPOR!</a>
+                            <a href="https://lapor.go.id/about" target="_blank" rel="noopener noreferrer" class="reference-link">Tentang SP4N-LAPOR!</a>
+                        </div>
+                        <p class="reference-note">SUARA WARGA mengambil inspirasi konseptual dari kebutuhan klasifikasi dan transparansi tersebut, tetapi bukan bagian dari SP4N-LAPOR! dan tidak memiliki integrasi dengannya.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="layanan" class="service-info-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Informasi Layanan</h2>
+                    <p class="section-subtitle">Jenis masukan publik dan alur partisipasi</p>
+                </div>
+
+                <div class="service-categories">
+                    <div class="service-category-card">
+                        <div class="service-category-header">
+                            <span class="service-icon">💡</span>
+                            <h3 class="service-category-title">Aspirasi dan Usulan</h3>
+                        </div>
+                        <div class="service-category-content">
+                            <p>Saran, gagasan, dan masukan untuk perbaikan lingkungan atau kebijakan publik.</p>
+                            <p><strong>Contoh aspirasi:</strong></p>
+                            <ul>
+                                <li>Usulan penambahan fasilitas umum</li>
+                                <li>Gagasan peningkatan ruang terbuka hijau</li>
+                                <li>Saran perbaikan kebersihan lingkungan</li>
+                                <li>Ide peningkatan infrastruktur lingkungan</li>
+                            </ul>
+                            <p>Prototype ini menyediakan simulasi form aspirasi dan contoh status pemrosesan untuk tujuan pembelajaran.</p>
+                            <div class="data-label" style="margin-top: 16px;">Output: Kartu Aspirasi Simulasi</div>
+                        </div>
+                    </div>
+
+                    <div class="service-category-card">
+                        <div class="service-category-header">
+                            <span class="service-icon">📢</span>
+                            <h3 class="service-category-title">Pengaduan & Informasi</h3>
+                        </div>
+                        <div class="service-category-content">
+                            <p><strong>Pengaduan:</strong> Keluhan terhadap pelayanan publik yang memerlukan tindak lanjut instansi.</p>
+                            <p><strong>Permintaan Informasi:</strong> Permohonan akses informasi publik sesuai UU KIP.</p>
+                            <p><strong>Penting untuk diketahui:</strong></p>
+                            <p>Prototype ini tidak mengirim data ke instansi pemerintah. Untuk pengaduan atau permintaan informasi yang memerlukan tindak lanjut resmi, gunakan kanal resmi:</p>
+                            <div class="official-channel-box">
+                                <p>Kanal Resmi Pengaduan:</p>
+                                <a href="https://lapor.go.id" target="_blank" rel="noopener noreferrer">SP4N-LAPOR!</a>
+                                <p style="margin-top: 8px;">atau hubungi instansi terkait secara langsung.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flow-section">
+                    <h3 class="subsection-title">Alur Aspirasi End-to-End</h3>
+                    <p class="section-subtitle" style="text-align: left; margin-bottom: 0;">Bagaimana aspirasi diproses dalam simulasi ini</p>
+                    
+                    <div class="flow-steps">
+                        <div class="flow-step">
+                            <div class="flow-step-number">1</div>
+                            <h4 class="flow-step-title">Baca Panduan</h4>
+                            <p class="flow-step-desc">Pengguna membaca panduan dan memilih kategori aspirasi</p>
+                        </div>
+                        <div class="flow-step">
+                            <div class="flow-step-number">2</div>
+                            <h4 class="flow-step-title">Isi Form</h4>
+                            <p class="flow-step-desc">Mengisi form simulasi tanpa data pribadi</p>
+                        </div>
+                        <div class="flow-step">
+                            <div class="flow-step-number">3</div>
+                            <h4 class="flow-step-title">Validasi</h4>
+                            <p class="flow-step-desc">Sistem validasi input dan berikan feedback</p>
+                        </div>
+                        <div class="flow-step">
+                            <div class="flow-step-number">4</div>
+                            <h4 class="flow-step-title">Konfirmasi</h4>
+                            <p class="flow-step-desc">Tampilkan kode simulasi dan ringkasan</p>
+                        </div>
+                    </div>
+
+                    <div class="flow-steps" style="margin-top: 32px;">
+                        <div class="flow-step">
+                            <div class="flow-step-number">5</div>
+                            <h4 class="flow-step-title">Status Simulasi</h4>
+                            <p class="flow-step-desc">Aspirasi muncul di state lokal dengan status contoh</p>
+                        </div>
+                        <div class="flow-step">
+                            <div class="flow-step-number">6</div>
+                            <h4 class="flow-step-title">Pahami Alur</h4>
+                            <p class="flow-step-desc">Pengguna memahami tahapan konseptual</p>
+                        </div>
+                        <div class="flow-step">
+                            <div class="flow-step-number">7</div>
+                            <h4 class="flow-step-title">Feedback</h4>
+                            <p class="flow-step-desc">Berikan feedback terhadap pengalaman prototype</p>
+                        </div>
+                        <div class="flow-step">
+                            <div class="flow-step-number">✓</div>
+                            <h4 class="flow-step-title">Selesai</h4>
+                            <p class="flow-step-desc">Pengguna memahami alur partisipasi</p>
+                        </div>
+                    </div>
+
+                    <div class="official-channel-box" style="margin-top: 32px;">
+                        <p><strong>Catatan Penting:</strong></p>
+                        <p style="font-weight: normal;">Data aspirasi dalam prototype ini tidak disimpan ke database dan tidak diteruskan ke instansi pemerintah. Semua data akan hilang saat sesi berakhir. Ini adalah simulasi untuk pembelajaran governansi digital.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="form-aspirasi" class="form-section">
+            <div class="container">
+                <div class="form-container">
+                    <div class="section-header">
+                        <h2 class="section-title">Form Aspirasi Simulasi</h2>
+                        <p class="section-subtitle">Coba sampaikan aspirasi dalam lingkungan simulasi</p>
+                    </div>
+
+                    <div class="form-warning">
+                        <h3 class="form-warning-title">Jangan Memasukkan Data Pribadi</h3>
+                        <ul class="form-warning-list">
+                            <li>Nama lengkap, NIK, atau nomor KK</li>
+                            <li>Alamat rumah lengkap</li>
+                            <li>Nomor telepon atau email pribadi</li>
+                            <li>Data kesehatan, keuangan, atau sensitif lainnya</li>
+                        </ul>
+                        <p style="margin-top: 12px; font-size: 14px; color: #78350F;"><strong>Ini adalah simulasi pembelajaran.</strong> Data tidak dikirim ke server atau instansi pemerintah.</p>
+                    </div>
+
+                    <form id="aspirationForm" class="aspiration-form">
+                        <div class="form-group">
+                            <label for="category" class="form-label">Kategori Aspirasi<span class="required">*</span></label>
+                            <select id="category" name="category" class="form-select" required>
+                                <option value="">-- Pilih Kategori --</option>
+                                <option value="Infrastruktur Lingkungan">Infrastruktur Lingkungan</option>
+                                <option value="Kebersihan & Persampahan">Kebersihan & Persampahan</option>
+                                <option value="Fasilitas Umum">Fasilitas Umum</option>
+                                <option value="Transportasi">Transportasi</option>
+                                <option value="Ruang Terbuka & Lingkungan">Ruang Terbuka & Lingkungan</option>
+                                <option value="Pelayanan Publik">Pelayanan Publik</option>
+                            </select>
+                            <p class="form-error" id="categoryError">Kategori wajib dipilih</p>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="title" class="form-label">Judul Aspirasi<span class="required">*</span></label>
+                            <input type="text" id="title" name="title" class="form-input" placeholder="Contoh: Usulan penambahan lampu jalan" required maxlength="100">
+                            <p class="form-hint">Maksimal 100 karakter</p>
+                            <p class="form-error" id="titleError">Judul aspirasi wajib diisi</p>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="area" class="form-label">Wilayah (Opsional)</label>
+                            <select id="area" name="area" class="form-select">
+                                <option value="">-- Pilih Kecamatan (Opsional) --</option>
+                                <option value="Asemrowo">Asemrowo</option>
+                                <option value="Benowo">Benowo</option>
+                                <option value="Bubutan">Bubutan</option>
+                                <option value="Bulak">Bulak</option>
+                                <option value="Dukuh Pakis">Dukuh Pakis</option>
+                                <option value="Gayungan">Gayungan</option>
+                                <option value="Genteng">Genteng</option>
+                                <option value="Gubeng">Gubeng</option>
+                                <option value="Gunung Anyar">Gunung Anyar</option>
+                                <option value="Jambangan">Jambangan</option>
+                                <option value="Karang Pilang">Karang Pilang</option>
+                                <option value="Kenjeran">Kenjeran</option>
+                                <option value="Krembangan">Krembangan</option>
+                                <option value="Lakarsantri">Lakarsantri</option>
+                                <option value="Mulyorejo">Mulyorejo</option>
+                                <option value="Pabean Cantian">Pabean Cantian</option>
+                                <option value="Pakal">Pakal</option>
+                                <option value="Rungkut">Rungkut</option>
+                                <option value="Sambikerep">Sambikerep</option>
+                                <option value="Sawahan">Sawahan</option>
+                                <option value="Semampir">Semampir</option>
+                                <option value="Simokerto">Simokerto</option>
+                                <option value="Sukolilo">Sukolilo</option>
+                                <option value="Sukomanunggal">Sukomanunggal</option>
+                                <option value="Tambaksari">Tambaksari</option>
+                                <option value="Tandes">Tandes</option>
+                                <option value="Tegalsari">Tegalsari</option>
+                                <option value="Tenggilis Mejoyo">Tenggilis Mejoyo</option>
+                                <option value="Wiyung">Wiyung</option>
+                                <option value="Wonocolo">Wonocolo</option>
+                                <option value="Wonokromo">Wonokromo</option>
+                            </select>
+                            <p class="form-hint">Pilih kecamatan terkait (tidak wajib)</p>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="description" class="form-label">Deskripsi Aspirasi<span class="required">*</span></label>
+                            <textarea id="description" name="description" class="form-textarea" placeholder="Jelaskan aspirasi Anda dengan detail. Jangan sertakan data pribadi." required maxlength="500"></textarea>
+                            <p class="form-hint">Maksimal 500 karakter. Jangan memasukkan data pribadi.</p>
+                            <p class="form-error" id="descriptionError">Deskripsi aspirasi wajib diisi</p>
+                        </div>
+
+                        <div class="form-group">
+                            <div class="form-checkbox-group">
+                                <input type="checkbox" id="agreement" name="agreement" class="form-checkbox" required>
+                                <label for="agreement" class="form-checkbox-label">
+                                    Saya memahami bahwa ini adalah simulasi prototype, data tidak dikirim ke instansi pemerintah, dan saya tidak memasukkan data pribadi atau informasi sensitif.
+                                </label>
+                            </div>
+                            <p class="form-error" id="agreementError">Anda harus menyetujui pernyataan ini</p>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary btn-submit">Kirim Aspirasi Simulasi</button>
+                            <button type="reset" class="btn btn-reset">Reset Form</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <div id="successModal" class="success-modal">
+            <div class="modal-content">
+                <div class="modal-icon">✅</div>
+                <h3 class="modal-title">Aspirasi Simulasi Berhasil Dikirim</h3>
+                <div class="modal-code" id="modalCode">SW-SIM-0007</div>
+                <div class="modal-summary" id="modalSummary"></div>
+                <p class="modal-text">Kode simulasi Anda telah dibuat. Ini adalah contoh bagaimana sistem dapat memberikan konfirmasi kepada pengguna.</p>
+                <div class="modal-disclaimer">
+                    <strong>Penting:</strong> Data ini hanya berada dalam simulasi prototype dan tidak dikirim ke instansi pemerintah. Data akan hilang saat sesi berakhir.
+                </div>
+                <div class="modal-actions">
+                    <button id="newAspiration" class="btn btn-primary">Buat Aspirasi Baru</button>
+                    <button id="closeModal" class="btn btn-secondary">Kembali ke Beranda</button>
+                </div>
+            </div>
+        </div>
+
+        <section id="jelajah" class="explore-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Jelajahi Aspirasi</h2>
+                    <p class="section-subtitle">Contoh aspirasi simulasi dari berbagai kategori</p>
+                    <span class="data-label">Semua Data Simulasi</span>
+                </div>
+
+                <div class="filter-bar" role="group" aria-label="Filter kategori aspirasi">
+                    <button type="button" class="filter-btn active" data-category="all">Semua</button>
+                    <button type="button" class="filter-btn" data-category="Infrastruktur Lingkungan">Infrastruktur Lingkungan</button>
+                    <button type="button" class="filter-btn" data-category="Kebersihan & Persampahan">Kebersihan & Persampahan</button>
+                    <button type="button" class="filter-btn" data-category="Fasilitas Umum">Fasilitas Umum</button>
+                    <button type="button" class="filter-btn" data-category="Transportasi">Transportasi</button>
+                    <button type="button" class="filter-btn" data-category="Ruang Terbuka & Lingkungan">Ruang Terbuka & Lingkungan</button>
+                    <button type="button" class="filter-btn" data-category="Pelayanan Publik">Pelayanan Publik</button>
+                </div>
+
+                <div id="aspirationsGrid" class="aspirations-grid"></div>
+
+                <div id="emptyAspirations" class="empty-state" hidden>
+                    <p class="empty-state-text">Belum ada aspirasi pada kategori ini. Jadilah bagian dari simulasi partisipasi dengan mencoba formulir aspirasi.</p>
+                    <a href="#form-aspirasi" class="btn btn-primary">Coba Sampaikan Aspirasi</a>
+                </div>
+
+                <div class="explore-note">
+                    <p><strong>Catatan:</strong> Semua aspirasi di atas adalah data simulasi untuk tujuan demonstrasi prototype. Nama wilayah, judul, deskripsi, status, dan jumlah dukungan adalah contoh fiktif dan tidak mewakili data atau kondisi nyata di wilayah tersebut.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="transparansi" class="transparency-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Transparansi & Edukasi</h2>
+                    <p class="section-subtitle">FAQ, regulasi, dan hak pengguna</p>
+                </div>
+
+                <div class="faq-section">
+                    <h3 class="subsection-title">Frequently Asked Questions (FAQ)</h3>
+                    
+                    <div class="faq-list">
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                <span>Apa itu SUARA WARGA?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>SUARA WARGA adalah prototype website untuk pembelajaran dan governansi digital. Platform ini mensimulasikan ruang partisipasi masyarakat dalam menyampaikan aspirasi publik.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                <span>Apakah ini website resmi Pemerintah Kota Surabaya?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p><strong>Tidak.</strong> SUARA WARGA adalah proyek akademik/simulasi untuk tujuan pembelajaran. Website ini bukan situs resmi Pemerintah Kota Surabaya atau instansi pemerintah lainnya.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                <span>Apakah aspirasi benar-benar dikirim ke pemerintah?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p><strong>Tidak.</strong> Aspirasi yang dikirim melalui prototype ini tidak diteruskan, tidak diproses, dan tidak ditindaklanjuti oleh instansi pemerintah. Data hanya ada dalam simulasi dan akan hilang saat sesi berakhir.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                <span>Apakah saya perlu login?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p><strong>Tidak.</strong> Prototype ini dirancang dengan akses publik tanpa memerlukan login atau registrasi. Semua konten dapat diakses langsung.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                <span>Apakah saya perlu memasukkan data pribadi?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p><strong>Tidak, dan jangan memasukkan data pribadi.</strong> Form tidak meminta nama lengkap, NIK, alamat rumah, nomor telepon, email, atau data sensitif lainnya. Jangan memasukkan informasi yang dapat mengidentifikasi Anda.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                <span>Apa perbedaan aspirasi, pengaduan, dan permintaan informasi?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p><strong>Aspirasi/Saran:</strong> Gagasan atau usulan untuk perbaikan kebijakan atau fasilitas publik.</p>
+                                <p><strong>Pengaduan:</strong> Keluhan terhadap pelayanan publik yang memerlukan tindak lanjut instansi.</p>
+                                <p><strong>Permintaan Informasi:</strong> Permohonan akses informasi publik sesuai UU KIP.</p>
+                                <p style="margin-top: 12px;">Prototype ini fokus pada simulasi aspirasi. Untuk pengaduan atau permintaan informasi resmi, gunakan kanal seperti <a href="https://lapor.go.id" target="_blank" rel="noopener noreferrer" style="color: var(--color-teal); text-decoration: underline;">SP4N-LAPOR!</a></p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                <span>Bagaimana cara menggunakan form simulasi?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>1. Baca peringatan tentang data pribadi</p>
+                                <p>2. Pilih kategori aspirasi</p>
+                                <p>3. Isi judul dan deskripsi (tanpa data pribadi)</p>
+                                <p>4. Pilih wilayah (opsional)</p>
+                                <p>5. Setujui pernyataan simulasi</p>
+                                <p>6. Kirim dan lihat kode simulasi</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                <span>Ke mana saya harus menyampaikan pengaduan yang benar-benar membutuhkan tindak lanjut?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Untuk pengaduan atau permintaan informasi yang memerlukan tindak lanjut resmi, gunakan kanal resmi:</p>
+                                <ul style="margin-top: 12px; list-style: none; padding: 0;">
+                                    <li style="margin-bottom: 8px;">• <a href="https://lapor.go.id" target="_blank" rel="noopener noreferrer" style="color: var(--color-teal); text-decoration: underline;">SP4N-LAPOR!</a> - Layanan aspirasi dan pengaduan nasional</li>
+                                    <li style="margin-bottom: 8px;">• <a href="https://surabaya.go.id" target="_blank" rel="noopener noreferrer" style="color: var(--color-teal); text-decoration: underline;">Portal Resmi Kota Surabaya</a></li>
+                                    <li>• Hubungi instansi terkait secara langsung</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="rights-section">
+                    <h3 class="subsection-title">Hak Pengguna</h3>
+                    <div class="rights-grid">
+                        <div class="right-card">
+                            <div class="right-icon">ℹ️</div>
+                            <h4 class="right-title">Informasi Jujur</h4>
+                            <p>Mendapat informasi yang jujur tentang fungsi dan batas platform</p>
+                        </div>
+                        <div class="right-card">
+                            <div class="right-icon">🔒</div>
+                            <h4 class="right-title">Privasi Terlindungi</h4>
+                            <p>Tidak diminta memberikan data pribadi untuk mencoba prototype</p>
+                        </div>
+                        <div class="right-card">
+                            <div class="right-icon">📊</div>
+                            <h4 class="right-title">Transparansi Data</h4>
+                            <p>Mengetahui bahwa contoh data adalah simulasi</p>
+                        </div>
+                        <div class="right-card">
+                            <div class="right-icon">♿</div>
+                            <h4 class="right-title">Akses Mudah</h4>
+                            <p>Mendapat pengalaman penggunaan yang mudah diakses</p>
+                        </div>
+                        <div class="right-card">
+                            <div class="right-icon">🔗</div>
+                            <h4 class="right-title">Kanal Resmi</h4>
+                            <p>Mengetahui kanal resmi yang relevan untuk kebutuhan nyata</p>
+                        </div>
+                        <div class="right-card">
+                            <div class="right-icon">✓</div>
+                            <h4 class="right-title">Tanpa Kewajiban</h4>
+                            <p>Tidak ada kewajiban memberikan data atau melanjutkan proses</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="regulation-section">
+                    <h3 class="subsection-title">Regulasi Relevan</h3>
+                    <p class="regulation-note">Regulasi berikut dicantumkan sebagai konteks edukasi, bukan pernyataan bahwa prototype telah memenuhi seluruh kewajiban penyelenggara layanan publik.</p>
+                    <div class="regulation-list">
+                        <div class="regulation-item">
+                            <h4>UU Nomor 25 Tahun 2009</h4>
+                            <p>Tentang Pelayanan Publik</p>
+                            <a href="https://peraturan.bpk.go.id/Details/38748/uu-no-25-tahun-2009" target="_blank" rel="noopener noreferrer">Lihat Regulasi →</a>
+                        </div>
+                        <div class="regulation-item">
+                            <h4>UU Nomor 14 Tahun 2008</h4>
+                            <p>Tentang Keterbukaan Informasi Publik</p>
+                            <a href="https://peraturan.bpk.go.id/Details/39047/uu-no-14-tahun-2008" target="_blank" rel="noopener noreferrer">Lihat Regulasi →</a>
+                        </div>
+                        <div class="regulation-item">
+                            <h4>Perpres Nomor 95 Tahun 2018</h4>
+                            <p>Tentang Sistem Pemerintahan Berbasis Elektronik</p>
+                            <a href="https://peraturan.bpk.go.id/" target="_blank" rel="noopener noreferrer">JDIH BPK →</a>
+                        </div>
+                        <div class="regulation-item">
+                            <h4>UU Nomor 27 Tahun 2022</h4>
+                            <p>Tentang Pelindungan Data Pribadi</p>
+                            <a href="https://peraturan.bpk.go.id/" target="_blank" rel="noopener noreferrer">JDIH BPK →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="update-info">
+                    <p><strong>Terakhir diperbarui:</strong> 17 Desember 2026</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="tentang" class="about-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Tentang Proyek</h2>
+                    <p class="section-subtitle">Informasi pengembang dan tujuan akademik</p>
+                </div>
+
+                <div class="about-grid about-grid-2col">
+                    <div class="about-card">
+                        <h3 class="about-card-title">Nama Proyek</h3>
+                        <p class="about-card-text">SUARA WARGA</p>
+                        <p class="about-card-desc">Platform Simulasi Aspirasi dan Partisipasi Masyarakat Kota Surabaya</p>
+                    </div>
+
+                    <div class="about-card">
+                        <h3 class="about-card-title">Tujuan Proyek</h3>
+                        <p class="about-card-text">Proyek Akademik/Simulasi</p>
+                        <p class="about-card-desc">Prototype untuk pembelajaran Digital Governance, E-Participation, dan Collaborative Governance</p>
+                    </div>
+
+                    <div class="about-card highlight about-card-full">
+                        <h3 class="about-card-title">Pengembang</h3>
+                        <div class="developer-grid">
+                            <div class="developer-info">
+                                <p class="developer-field"><strong>Nama:</strong> <span class="placeholder">[Isi nama mahasiswa]</span></p>
+                                <p class="developer-field"><strong>NIM:</strong> <span class="placeholder">[Isi NIM]</span></p>
+                                <p class="developer-field"><strong>Program Studi:</strong> <span class="placeholder">[Isi program studi]</span></p>
+                                <p class="developer-field"><strong>Institusi:</strong> <span class="placeholder">[Isi nama perguruan tinggi]</span></p>
+                            </div>
+                        </div>
+                        <div class="placeholder-note">
+                            <p><strong>Catatan:</strong> Placeholder di atas harus diganti oleh pemilik proyek sebelum presentasi final.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sources-section">
+                    <h3 class="subsection-title">Sumber & Atribusi</h3>
+                    
+                    <div class="source-category">
+                        <h4 class="source-category-title">Referensi Konseptual</h4>
+                        <ul class="source-list">
+                            <li>
+                                <strong>SP4N-LAPOR!</strong> - Layanan Aspirasi dan Pengaduan Online Rakyat
+                                <br><a href="https://lapor.go.id" target="_blank" rel="noopener noreferrer">https://lapor.go.id</a>
+                                <br><span class="source-note">Digunakan sebagai referensi konseptual klasifikasi masukan publik</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="source-category">
+                        <h4 class="source-category-title">Regulasi</h4>
+                        <ul class="source-list">
+                            <li>UU No. 25 Tahun 2009 tentang Pelayanan Publik - <a href="https://peraturan.bpk.go.id/Details/38748/uu-no-25-tahun-2009" target="_blank" rel="noopener noreferrer">JDIH BPK</a></li>
+                            <li>UU No. 14 Tahun 2008 tentang Keterbukaan Informasi Publik - <a href="https://peraturan.bpk.go.id/Details/39047/uu-no-14-tahun-2008" target="_blank" rel="noopener noreferrer">JDIH BPK</a></li>
+                            <li>Perpres No. 95 Tahun 2018 tentang Sistem Pemerintahan Berbasis Elektronik</li>
+                            <li>UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi</li>
+                        </ul>
+                    </div>
+
+                    <div class="source-category">
+                        <h4 class="source-category-title">Assets</h4>
+                        <ul class="source-list">
+                            <li><strong>Fonts:</strong> Inter & Poppins dari Google Fonts - <a href="https://fonts.google.com" target="_blank" rel="noopener noreferrer">fonts.google.com</a> (Open Font License)</li>
+                            <li><strong>Icons:</strong> Unicode Emoji (native sistem operasi)</li>
+                            <li><strong>Color Palette:</strong> Custom design (navy #153B50, teal #237C83, gold #F4B942)</li>
+                        </ul>
+                    </div>
+
+                    <div class="source-category">
+                        <h4 class="source-category-title">Data</h4>
+                        <ul class="source-list">
+                            <li><strong>Semua data aspirasi, statistik, dan contoh adalah data simulasi/dummy.</strong></li>
+                            <li>Nama wilayah mengacu pada kecamatan di Kota Surabaya sebagai konteks studi kasus.</li>
+                            <li>Tidak ada data pribadi nyata atau data warga yang digunakan dalam prototype ini.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="disclaimer-final">
+                    <h3 class="subsection-title">Disclaimer Final</h3>
+                    <div class="disclaimer-box">
+                        <p><strong>SUARA WARGA</strong> adalah proyek akademik/simulasi untuk tujuan pembelajaran dan governansi digital. Website ini bukan situs resmi Pemerintah Kota Surabaya atau instansi pemerintah lainnya.</p>
+                        <p>Data yang ditampilkan merupakan data simulasi. Aspirasi yang dikirim melalui prototype ini tidak diteruskan, tidak diproses, dan tidak ditindaklanjuti oleh instansi pemerintah.</p>
+                        <p><strong>Jangan memasukkan data pribadi atau informasi sensitif.</strong></p>
+                    </div>
+                </div>
+
+                <div class="update-info">
+                    <p><strong>Versi:</strong> 1.0</p>
+                    <p><strong>Terakhir diperbarui:</strong> 17 Desember 2026</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="cta-title">Siap Mencoba Platform?</h2>
+                    <p class="cta-text">Mulai jelajahi fitur simulasi atau sampaikan aspirasi contoh</p>
+                    <div class="cta-buttons">
+                        <a href="#form-aspirasi" class="btn btn-primary btn-large">Coba Form Aspirasi</a>
+                        <a href="#beranda" class="btn btn-outline btn-large">Kembali ke Beranda</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-disclaimer">
+                <div class="disclaimer-box">
+                    <h3 class="disclaimer-title">Disclaimer</h3>
+                    <p>SUARA WARGA merupakan proyek akademik/simulasi untuk tujuan pembelajaran dan governansi digital. Website ini bukan situs resmi Pemerintah Kota Surabaya atau instansi pemerintah lainnya. Data yang ditampilkan merupakan data simulasi. Aspirasi yang dikirim melalui prototype ini tidak diteruskan, tidak diproses, dan tidak ditindaklanjuti oleh instansi pemerintah. Jangan memasukkan data pribadi atau informasi sensitif.</p>
+                </div>
+            </div>
+
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4 class="footer-title">SUARA WARGA</h4>
+                    <p class="footer-text">Platform simulasi partisipasi masyarakat untuk pembelajaran governansi digital.</p>
+                    <span class="badge badge-academic-footer">Proyek Akademik</span>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-title">Navigasi</h4>
+                    <ul class="footer-links">
+                        <li><a href="#beranda">Beranda</a></li>
+                        <li><a href="#profil">Profil & Masalah</a></li>
+                        <li><a href="#layanan">Informasi Layanan</a></li>
+                        <li><a href="#jelajah">Jelajahi Aspirasi</a></li>
+                        <li><a href="#transparansi">Transparansi</a></li>
+                        <li><a href="#tentang">Tentang</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-title">Referensi Resmi</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://lapor.go.id" target="_blank" rel="noopener noreferrer">SP4N-LAPOR!</a></li>
+                        <li><a href="https://peraturan.bpk.go.id" target="_blank" rel="noopener noreferrer">JDIH BPK</a></li>
+                        <li><a href="https://surabaya.go.id" target="_blank" rel="noopener noreferrer">Portal Kota Surabaya</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-title">Informasi</h4>
+                    <p class="footer-text">Wilayah Studi: Kota Surabaya</p>
+                    <p class="footer-text">Status: Prototype Akademik</p>
+                    <p class="footer-text">Terakhir diperbarui: 17 Desember 2026</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 SUARA WARGA. Proyek akademik untuk pembelajaran dan Digital Governance.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
